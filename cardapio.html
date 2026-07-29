@@ -1,0 +1,2125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cardápio Brasa Prime Burger - Hambúrgueres artesanais premium preparados na brasa.">
+<meta name="theme-color" content="#0D0D0D">
+<meta name="robots" content="index, follow">
+<title>Cardápio - Brasa Prime Burger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0D0D0D;
+  color: #fff;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+::selection { background: rgba(212,160,23,0.3); color: #fff; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0D0D0D; }
+::-webkit-scrollbar-thumb { background: #D4A017; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #b8890f; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.section-padding { padding: 110px 0; }
+.section-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2.8rem, 5vw, 4.2rem);
+  color: #D4A017;
+  text-align: center;
+  margin-bottom: 8px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.section-subtitle {
+  text-align: center;
+  color: #888;
+  font-size: 1.05rem;
+  font-weight: 400;
+  margin-bottom: 55px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 36px;
+  border-radius: 50px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  position: relative;
+  overflow: hidden;
+}
+.btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.15), transparent);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.btn:hover::after { opacity: 1; }
+.btn-primary {
+  background: linear-gradient(135deg, #D4A017, #e8b830, #D4A017);
+  background-size: 200% 200%;
+  color: #0D0D0D;
+  box-shadow: 0 4px 25px rgba(212,160,23,0.25);
+  animation: goldShimmer 4s ease-in-out infinite;
+}
+@keyframes goldShimmer {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 40px rgba(212,160,23,0.45);
+}
+.btn-primary:active { transform: translateY(-1px); }
+.btn-outline {
+  background: transparent;
+  color: #D4A017;
+  border: 2px solid #D4A017;
+}
+.btn-outline:hover {
+  background: #D4A017;
+  color: #0D0D0D;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(212,160,23,0.3);
+}
+.btn-whatsapp {
+  background: linear-gradient(135deg, #25D366, #20bd5a);
+  color: #fff;
+  box-shadow: 0 4px 25px rgba(37,211,102,0.3);
+}
+.btn-whatsapp:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 40px rgba(37,211,102,0.5);
+}
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 22px 0;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  background: rgba(13,13,13,0.97);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(212,160,23,0.08);
+  box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+}
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.9rem;
+  color: #D4A017;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 1001;
+}
+.logo-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-size: 1.6rem;
+  color: #D4A017;
+}
+.logo-icon .flame {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  font-size: 0.7rem;
+  color: #ff6b35;
+  filter: drop-shadow(0 0 6px rgba(255,107,53,0.6));
+  animation: flameDance 1.2s ease-in-out infinite;
+}
+@keyframes flameDance {
+  0%, 100% { transform: scale(1) rotate(-3deg); opacity: 1; }
+  25% { transform: scale(1.15) rotate(5deg); opacity: 0.85; }
+  50% { transform: scale(1.2) rotate(-2deg); opacity: 0.7; }
+  75% { transform: scale(1.1) rotate(8deg); opacity: 0.9; }
+}
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.nav-menu a {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.75);
+  transition: color 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  position: relative;
+  padding: 4px 0;
+}
+.nav-menu a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #D4A017;
+  transition: width 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border-radius: 1px;
+}
+.nav-menu a:hover { color: #D4A017; }
+.nav-menu a:hover::after { width: 100%; }
+.nav-menu .btn-nav {
+  padding: 10px 26px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #D4A017, #e8b830);
+  color: #0D0D0D;
+  font-weight: 700;
+  font-size: 0.78rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.35s;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+.nav-menu .btn-nav:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(212,160,23,0.4);
+  color: #0D0D0D;
+}
+.nav-menu .btn-nav::after { display: none; }
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+  z-index: 1001;
+  padding: 5px;
+}
+.hamburger span {
+  width: 28px;
+  height: 2.5px;
+  background: #D4A017;
+  border-radius: 2px;
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transform-origin: center;
+}
+.page-header {
+  padding-top: 140px;
+  padding-bottom: 40px;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(13,13,13,0.95), rgba(13,13,13,0.8));
+}
+.page-header h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  color: #D4A017;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.page-header p {
+  color: #888;
+  font-size: 1.05rem;
+  margin-top: 10px;
+}
+.promo-banner {
+  background: linear-gradient(135deg, rgba(212,160,23,0.12), rgba(212,160,23,0.04));
+  border-top: 1px solid rgba(212,160,23,0.08);
+  border-bottom: 1px solid rgba(212,160,23,0.08);
+  padding: 12px 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #ccc;
+}
+.promo-banner .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.promo-icon { color: #D4A017; }
+.promo-divider { color: #444; font-size: 0.9rem; }
+.promo-text strong { color: #D4A017; }
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 28px;
+}
+.menu-card {
+  background: linear-gradient(145deg, #1B1B1B, #151515);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: all 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border: 1px solid rgba(212,160,23,0.06);
+  position: relative;
+  cursor: pointer;
+}
+.menu-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+  border-color: rgba(212,160,23,0.15);
+}
+.menu-card-img {
+  height: 230px;
+  overflow: hidden;
+  position: relative;
+}
+.menu-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.menu-card:hover .menu-card-img img { transform: scale(1.12); }
+.menu-card-img .tag {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: linear-gradient(135deg, #D4A017, #e8b830);
+  color: #0D0D0D;
+  padding: 5px 16px;
+  border-radius: 50px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(212,160,23,0.3);
+  z-index: 2;
+}
+.menu-card-img .tag.hot { background: linear-gradient(135deg, #c0392b, #e74c3c); color: #fff; box-shadow: 0 4px 15px rgba(192,57,43,0.3); }
+.menu-card-body { padding: 25px 28px 28px; }
+.menu-card-body h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.55rem;
+  color: #fff;
+  margin-bottom: 8px;
+  letter-spacing: 1.2px;
+}
+.menu-card-body p { font-size: 0.85rem; color: #888; line-height: 1.65; margin-bottom: 18px; }
+.menu-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,0.04);
+}
+.menu-card-footer .price {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.9rem;
+  color: #D4A017;
+  letter-spacing: 1.5px;
+}
+.menu-card-footer .btn {
+  padding: 10px 22px;
+  font-size: 0.72rem;
+}
+.combo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.combo-card {
+  background: linear-gradient(145deg, #1B1B1B, #151515);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: all 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border: 1px solid rgba(212,160,23,0.06);
+  position: relative;
+  cursor: pointer;
+}
+.combo-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+  border-color: rgba(212,160,23,0.15);
+}
+.combo-card .badge-combo {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: linear-gradient(135deg, #c0392b, #e74c3c);
+  color: #fff;
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  z-index: 2;
+  box-shadow: 0 4px 15px rgba(192,57,43,0.3);
+}
+.combo-card-img {
+  height: 210px;
+  overflow: hidden;
+}
+.combo-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.combo-card:hover .combo-card-img img { transform: scale(1.12); }
+.combo-card-body { padding: 25px 28px 28px; }
+.combo-card-body h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.55rem;
+  color: #fff;
+  margin-bottom: 12px;
+  letter-spacing: 1.2px;
+}
+.combo-items { margin-bottom: 18px; }
+.combo-items li {
+  font-size: 0.85rem;
+  color: #aaa;
+  padding: 5px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.combo-items li i { color: #D4A017; font-size: 0.65rem; }
+.combo-price {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.combo-price .current { font-family: 'Bebas Neue', sans-serif; font-size: 2.1rem; color: #D4A017; letter-spacing: 1px; }
+.combo-price .old { font-size: 0.95rem; color: #555; text-decoration: line-through; }
+.combo-card-body .btn { width: 100%; text-align: center; }
+.footer {
+  padding: 70px 0 0;
+  border-top: 1px solid rgba(212,160,23,0.08);
+  background: #0a0a0a;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 45px;
+  padding-bottom: 50px;
+}
+.footer h4 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.35rem;
+  color: #D4A017;
+  margin-bottom: 22px;
+  letter-spacing: 1.5px;
+}
+.footer p, .footer a {
+  font-size: 0.85rem;
+  color: #888;
+  line-height: 2.1;
+  display: block;
+  transition: color 0.3s;
+}
+.footer a:hover { color: #D4A017; }
+.footer .logo { margin-bottom: 18px; }
+.footer .social { display: flex; gap: 12px; margin-top: 20px; }
+.footer .social a {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1B1B1B;
+  border-radius: 50%;
+  transition: all 0.35s;
+  font-size: 1rem;
+  color: #888;
+  border: 1px solid transparent;
+}
+.footer .social a:hover {
+  background: #D4A017;
+  color: #0D0D0D;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(212,160,23,0.2);
+}
+.footer-contact li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+.footer-contact i { color: #D4A017; margin-top: 5px; min-width: 16px; font-size: 0.85rem; }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.04);
+  padding: 22px 0;
+  text-align: center;
+  font-size: 0.78rem;
+  color: #555;
+}
+.whatsapp-float {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #25D366, #20bd5a);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.8rem;
+  box-shadow: 0 6px 25px rgba(37,211,102,0.4);
+  z-index: 999;
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  animation: pulseWhats 2.5s ease-in-out infinite;
+}
+@keyframes pulseWhats {
+  0%, 100% { box-shadow: 0 6px 25px rgba(37,211,102,0.4); transform: scale(1); }
+  50% { box-shadow: 0 6px 50px rgba(37,211,102,0.7); transform: scale(1.05); }
+}
+.whatsapp-float:hover {
+  transform: scale(1.1) translateY(-3px);
+  color: #fff;
+  box-shadow: 0 8px 40px rgba(37,211,102,0.6);
+}
+.section-dark { background: #0D0D0D; }
+.section-gray {
+  background: #1B1B1B;
+  position: relative;
+}
+.section-gray::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  max-width: 400px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212,160,23,0.15), transparent);
+}
+@media (max-width: 1024px) {
+  .combo-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .hamburger { display: flex; }
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 300px;
+    height: 100vh;
+    background: #0D0D0D;
+    flex-direction: column;
+    padding: 100px 35px 40px;
+    gap: 18px;
+    transition: right 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    box-shadow: -20px 0 50px rgba(0,0,0,0.8);
+    align-items: stretch;
+    border-left: 1px solid rgba(212,160,23,0.08);
+  }
+  .nav-menu.open { right: 0; }
+  .nav-menu a { font-size: 1rem; padding: 8px 0; }
+  .nav-menu .btn-nav { text-align: center; padding: 14px; }
+  .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(6px, 6px); }
+  .hamburger.open span:nth-child(2) { opacity: 0; transform: translateX(-10px); }
+  .hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(6px, -6px); }
+  .combo-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 35px; }
+  .menu-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .section-padding { padding: 70px 0; }
+  .menu-grid { gap: 20px; }
+  .combo-grid { gap: 20px; }
+}
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0,0,0,0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  cursor: pointer;
+  padding: 20px;
+}
+.modal-overlay.open { opacity: 1; visibility: visible; }
+.modal-overlay.open .modal-content {
+  transform: scale(1) translateY(0);
+  opacity: 1;
+}
+.modal-content {
+  background: linear-gradient(160deg, #1B1B1B, #131313);
+  border-radius: 20px;
+  max-width: 680px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  transform: scale(0.85) translateY(30px);
+  opacity: 0;
+  transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  cursor: default;
+  border: 1px solid rgba(212,160,23,0.12);
+  position: relative;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.6), 0 0 60px rgba(212,160,23,0.04);
+}
+.modal-content::-webkit-scrollbar { width: 4px; }
+.modal-content::-webkit-scrollbar-track { background: transparent; }
+.modal-content::-webkit-scrollbar-thumb { background: rgba(212,160,23,0.3); border-radius: 2px; }
+.modal-img-wrap {
+  position: relative;
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+  border-radius: 20px 20px 0 0;
+}
+.modal-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.modal-overlay.open .modal-img { transform: scale(1.05); }
+.modal-img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(13,13,13,0.9) 0%, rgba(13,13,13,0.1) 40%, transparent 70%);
+  pointer-events: none;
+}
+.modal-img-badge {
+  position: absolute;
+  bottom: 20px;
+  left: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  border-radius: 50px;
+  background: rgba(212,160,23,0.15);
+  border: 1px solid rgba(212,160,23,0.25);
+  color: #D4A017;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  backdrop-filter: blur(4px);
+  pointer-events: none;
+}
+.modal-img-badge i { font-size: 0.7rem; }
+.modal-body {
+  padding: 28px 32px 32px;
+  position: relative;
+}
+.modal-body::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 32px;
+  right: 32px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(212,160,23,0.2), transparent);
+}
+.modal-body-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.modal-body h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.4rem;
+  color: #fff;
+  letter-spacing: 2.5px;
+  line-height: 1;
+}
+.modal-body .modal-price {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.2rem;
+  color: #D4A017;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+  padding: 4px 18px;
+  background: rgba(212,160,23,0.08);
+  border-radius: 10px;
+  border: 1px solid rgba(212,160,23,0.1);
+}
+.modal-body .modal-desc {
+  color: #aaa;
+  font-size: 0.95rem;
+  line-height: 1.85;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+.modal-body .modal-desc i { color: #D4A017; margin-right: 4px; }
+.modal-body .btn {
+  width: 100%;
+  text-align: center;
+  padding: 18px;
+  font-size: 1.05rem;
+  letter-spacing: 2px;
+  border-radius: 14px;
+}
+.modal-body .btn i { font-size: 1.2rem; }
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: rgba(0,0,0,0.65);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: #fff;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 1.6rem;
+  cursor: pointer;
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+  opacity: 0.85;
+}
+.modal-close:hover {
+  background: #D4A017;
+  color: #0D0D0D;
+  transform: rotate(90deg) scale(1.05);
+  opacity: 1;
+  border-color: #D4A017;
+  box-shadow: 0 4px 20px rgba(212,160,23,0.3);
+}
+@media (max-width: 768px) {
+  .modal-img-wrap { height: 220px; }
+  .modal-body { padding: 20px 20px 24px; }
+  .modal-body::before { left: 20px; right: 20px; }
+  .modal-body-header { flex-direction: column; gap: 8px; }
+  .modal-body h2 { font-size: 1.8rem; }
+  .modal-body .modal-price { font-size: 1.6rem; padding: 2px 14px; }
+  .modal-img-badge { bottom: 14px; left: 16px; font-size: 0.65rem; padding: 4px 12px; }
+}
+.cart-btn {
+  position: relative;
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.75);
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: color 0.3s;
+  padding: 4px 8px;
+}
+.cart-btn:hover { color: #D4A017; }
+.cart-count {
+  position: absolute;
+  top: -4px;
+  right: -2px;
+  background: #D4A017;
+  color: #0D0D0D;
+  font-size: 0.6rem;
+  font-weight: 700;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(0);
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.cart-count.show { opacity: 1; transform: scale(1); }
+.cart-sidebar {
+  position: fixed;
+  top: 0;
+  right: -420px;
+  width: 400px;
+  max-width: 100vw;
+  height: 100vh;
+  background: linear-gradient(160deg, #1B1B1B, #131313);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  transition: right 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border-left: 1px solid rgba(212,160,23,0.08);
+  box-shadow: -20px 0 60px rgba(0,0,0,0.5);
+}
+.cart-sidebar.open { right: 0; }
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s;
+}
+.cart-overlay.open { opacity: 1; visibility: visible; }
+.cart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 24px 18px;
+  border-bottom: 1px solid rgba(212,160,23,0.08);
+}
+.cart-header h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.6rem;
+  color: #fff;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.cart-header h3 i { color: #D4A017; }
+.cart-header h3 span {
+  font-size: 0.85rem;
+  color: #888;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.cart-close {
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: color 0.3s;
+  padding: 4px;
+}
+.cart-close:hover { color: #D4A017; }
+.cart-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 24px;
+}
+.cart-body::-webkit-scrollbar { width: 4px; }
+.cart-body::-webkit-scrollbar-track { background: transparent; }
+.cart-body::-webkit-scrollbar-thumb { background: rgba(212,160,23,0.2); border-radius: 2px; }
+.cart-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: #555;
+}
+.cart-empty i { font-size: 3rem; margin-bottom: 16px; color: #333; }
+.cart-empty p { font-size: 0.9rem; }
+.cart-item {
+  display: flex;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+.cart-item-img {
+  width: 64px;
+  height: 64px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.cart-item-info { flex: 1; min-width: 0; }
+.cart-item-info h4 {
+  font-size: 0.9rem;
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+.cart-item-info .cart-item-detail {
+  font-size: 0.72rem;
+  color: #888;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+.cart-item-info .cart-item-price {
+  font-size: 0.85rem;
+  color: #D4A017;
+  font-weight: 600;
+}
+.cart-item-qty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.cart-item-qty button {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(212,160,23,0.2);
+  background: transparent;
+  color: #D4A017;
+  cursor: pointer;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+.cart-item-qty button:hover { background: #D4A017; color: #0D0D0D; border-color: #D4A017; }
+.cart-item-qty span {
+  font-size: 0.85rem;
+  color: #fff;
+  font-weight: 600;
+  min-width: 20px;
+  text-align: center;
+}
+.cart-item-remove {
+  background: none;
+  border: none;
+  color: #555;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+  padding: 0 4px;
+  align-self: flex-start;
+}
+.cart-item-remove:hover { color: #e74c3c; }
+.cart-footer {
+  padding: 20px 24px 28px;
+  border-top: 1px solid rgba(212,160,23,0.08);
+  background: rgba(0,0,0,0.2);
+}
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.cart-total span:first-child { color: #aaa; font-size: 0.9rem; }
+.cart-total .cart-total-value {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.8rem;
+  color: #D4A017;
+  letter-spacing: 1.5px;
+}
+.cart-footer .btn { width: 100%; text-align: center; padding: 16px; font-size: 1rem; border-radius: 14px; }
+.cart-footer .btn i { font-size: 1.15rem; }
+.customize-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9997;
+  background: rgba(0,0,0,0.88);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s;
+  cursor: pointer;
+  padding: 20px;
+}
+.customize-overlay.open { opacity: 1; visibility: visible; }
+.customize-overlay.open .customize-content { transform: scale(1) translateY(0); opacity: 1; }
+.customize-content {
+  background: linear-gradient(160deg, #1B1B1B, #131313);
+  border-radius: 20px;
+  max-width: 520px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  transform: scale(0.85) translateY(20px);
+  opacity: 0;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  cursor: default;
+  border: 1px solid rgba(212,160,23,0.1);
+  position: relative;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+}
+.customize-content::-webkit-scrollbar { width: 4px; }
+.customize-content::-webkit-scrollbar-track { background: transparent; }
+.customize-content::-webkit-scrollbar-thumb { background: rgba(212,160,23,0.3); border-radius: 2px; }
+.customize-header {
+  padding: 24px 28px 16px;
+  border-bottom: 1px solid rgba(212,160,23,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.customize-header h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.6rem;
+  color: #fff;
+  letter-spacing: 2px;
+}
+.customize-header h3 small {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.8rem;
+  color: #D4A017;
+  font-weight: 400;
+  letter-spacing: 0;
+  display: block;
+}
+.customize-close {
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: color 0.3s;
+  padding: 4px;
+}
+.customize-close:hover { color: #D4A017; }
+.customize-body { padding: 20px 28px 24px; }
+.customize-section { margin-bottom: 20px; }
+.customize-section h4 {
+  font-size: 0.82rem;
+  color: #D4A017;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.customize-section h4 i { font-size: 0.75rem; }
+.ingredient-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+.ingredient-row:last-child { border-bottom: none; }
+.ingredient-row label {
+  font-size: 0.88rem;
+  color: #ccc;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+.ingredient-row input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #555;
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s;
+  flex-shrink: 0;
+}
+.ingredient-row input[type="checkbox"]:checked { background: #D4A017; border-color: #D4A017; }
+.ingredient-row input[type="checkbox"]:checked::after {
+  content: '\f00c';
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+  font-size: 0.65rem;
+  color: #0D0D0D;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.extra-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+.extra-row:last-child { border-bottom: none; }
+.extra-row label {
+  font-size: 0.88rem;
+  color: #ccc;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+.extra-row input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #555;
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s;
+  flex-shrink: 0;
+}
+.extra-row input[type="checkbox"]:checked { background: #D4A017; border-color: #D4A017; }
+.extra-row input[type="checkbox"]:checked::after {
+  content: '\f00c';
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+  font-size: 0.65rem;
+  color: #0D0D0D;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.extra-row .extra-price, .ingredient-row .ing-price {
+  font-size: 0.8rem;
+  color: #D4A017;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.customize-notes {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: rgba(255,255,255,0.03);
+  color: #fff;
+  font-size: 0.85rem;
+  font-family: 'Poppins', sans-serif;
+  resize: none;
+  outline: none;
+  transition: border-color 0.3s;
+}
+.customize-notes:focus { border-color: rgba(212,160,23,0.3); }
+.customize-notes::placeholder { color: #555; }
+.customize-checkboxes { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.customize-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: rgba(255,255,255,0.03);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 0.82rem;
+  color: #ccc;
+}
+.customize-checkbox:hover { background: rgba(212,160,23,0.08); }
+.customize-checkbox input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #555;
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s;
+  flex-shrink: 0;
+}
+.customize-checkbox input[type="checkbox"]:checked {
+  background: #D4A017;
+  border-color: #D4A017;
+}
+.customize-checkbox input[type="checkbox"]:checked::after {
+  content: '\f00c';
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+  font-size: 0.6rem;
+  color: #0D0D0D;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.customize-checkbox small { color: #D4A017; font-weight: 600; }
+.customize-footer {
+  padding: 16px 28px 24px;
+  border-top: 1px solid rgba(212,160,23,0.08);
+  display: flex;
+  gap: 12px;
+}
+.customize-footer .btn { flex: 1; text-align: center; padding: 14px; font-size: 0.9rem; border-radius: 12px; }
+.order-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(0,0,0,0.88);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s;
+  cursor: pointer;
+  padding: 20px;
+}
+.order-overlay.open { opacity: 1; visibility: visible; }
+.order-overlay.open .order-content { transform: scale(1) translateY(0); opacity: 1; }
+.order-content {
+  background: linear-gradient(160deg, #1B1B1B, #131313);
+  border-radius: 20px;
+  max-width: 480px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  transform: scale(0.85) translateY(20px);
+  opacity: 0;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  cursor: default;
+  border: 1px solid rgba(212,160,23,0.1);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+}
+.order-content::-webkit-scrollbar { width: 4px; }
+.order-content::-webkit-scrollbar-track { background: transparent; }
+.order-content::-webkit-scrollbar-thumb { background: rgba(212,160,23,0.3); border-radius: 2px; }
+.order-header {
+  padding: 24px 28px 16px;
+  border-bottom: 1px solid rgba(212,160,23,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.order-header h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.6rem;
+  color: #fff;
+  letter-spacing: 2px;
+}
+.order-header h3 i { color: #D4A017; margin-right: 8px; }
+.order-body { padding: 20px 28px 24px; }
+.order-field { margin-bottom: 16px; }
+.order-field label {
+  display: block;
+  font-size: 0.75rem;
+  color: #D4A017;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+.order-field input, .order-field select {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: rgba(255,255,255,0.03);
+  color: #fff;
+  font-size: 0.9rem;
+  font-family: 'Poppins', sans-serif;
+  outline: none;
+  transition: border-color 0.3s;
+}
+.order-field input:focus, .order-field select:focus { border-color: rgba(212,160,23,0.3); }
+.order-field select option { background: #1B1B1B; color: #fff; }
+.order-footer {
+  padding: 16px 28px 24px;
+  border-top: 1px solid rgba(212,160,23,0.08);
+  display: flex;
+  gap: 12px;
+}
+.order-footer .btn { flex: 1; text-align: center; padding: 14px; font-size: 0.9rem; border-radius: 12px; }
+.sub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 22px;
+}
+.sub-card {
+  background: linear-gradient(145deg, #1B1B1B, #151515);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border: 1px solid rgba(212,160,23,0.06);
+  cursor: pointer;
+}
+.sub-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+  border-color: rgba(212,160,23,0.12);
+}
+.sub-card-img {
+  height: 170px;
+  overflow: hidden;
+}
+.sub-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.sub-card:hover .sub-card-img img { transform: scale(1.1); }
+.sub-card-body { padding: 18px 20px 20px; }
+.sub-card-body h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.3rem;
+  color: #fff;
+  margin-bottom: 4px;
+  letter-spacing: 1.2px;
+}
+.sub-card-body p { font-size: 0.78rem; color: #888; line-height: 1.5; margin-bottom: 12px; }
+.sub-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.sub-card-footer .price {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.5rem;
+  color: #D4A017;
+  letter-spacing: 1.5px;
+}
+.sub-card-footer .btn { padding: 8px 16px; font-size: 0.66rem; }
+@media (max-width: 768px) {
+  .cart-sidebar { width: 100%; right: -100%; }
+  .customize-content { max-width: 100%; margin: 10px; }
+  .sub-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .sub-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar" role="navigation" aria-label="Navegação principal">
+  <div class="container">
+    <a href="index.html" class="logo" aria-label="Brasa Prime Burger - Voltar ao início">
+      <span class="logo-icon">
+        <i class="fas fa-burger"></i>
+        <span class="flame"><i class="fas fa-fire"></i></span>
+      </span>
+      Brasa Prime
+    </a>
+    <ul class="nav-menu" id="navMenu" role="menubar">
+      <li role="none"><a href="index.html" role="menuitem">Início</a></li>
+      <li role="none"><a href="cardapio.html" role="menuitem">Cardápio</a></li>
+      <li role="none"><a href="index.html#combos" role="menuitem">Combos</a></li>
+      <li role="none"><a href="index.html#about" role="menuitem">Sobre</a></li>
+      <li role="none"><a href="index.html#testimonials" role="menuitem">Avaliações</a></li>
+      <li role="none"><a href="index.html#footer" role="menuitem">Contato</a></li>
+      <li role="none"><button class="cart-btn" id="cartToggle" aria-label="Abrir carrinho"><i class="fas fa-shopping-bag"></i><span class="cart-count" id="cartCount">0</span></button></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<section class="page-header">
+  <div class="container">
+    <h1 data-aos="fade-up">Nosso Cardápio</h1>
+    <p data-aos="fade-up" data-aos-delay="80">Hambúrgueres artesanais preparados na brasa</p>
+  </div>
+</section>
+
+<div class="promo-banner">
+  <div class="container">
+    <span class="promo-icon"><i class="fas fa-truck"></i></span>
+    <span class="promo-text"><strong>Delivery Grátis</strong> em pedidos acima de R$ 50,00</span>
+    <span class="promo-divider">|</span>
+    <span class="promo-icon"><i class="fas fa-clock"></i></span>
+    <span class="promo-text">Seg a Dom: <strong>18h às 23h</strong></span>
+  </div>
+</div>
+
+<section class="menu section-dark section-padding" id="menu">
+  <div class="container">
+    <div class="menu-grid">
+      <div class="menu-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=85" alt="Brasa Prime Burger" loading="lazy">
+          <span class="tag">Destaque</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Brasa Prime</h3>
+          <p>Blend de Angus 200g, queijo cheddar, bacon crocante, cebola caramelizada e molho especial da casa.</p>
+          <div class="menu-card-footer">
+            <span class="price">R$ 34,90</span>
+            <button class="btn btn-primary" onclick="openCustomize('Brasa Prime', 34.90, 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&q=85" alt="Classic Burger" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <h3>Classic Burger</h3>
+          <p>Hambúrguer 150g, queijo prato, alface crocante, tomate e maionese verde artesanal.</p>
+          <div class="menu-card-footer">
+            <span class="price">R$ 26,90</span>
+            <button class="btn btn-primary" onclick="openCustomize('Classic Burger', 26.90, 'https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1586816001966-79b736744398?w=600&q=85" alt="Cheddar Explosion" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <h3>Cheddar Explosion</h3>
+          <p>Blend 180g coberto com cheddar cremoso, cebola crispy e molho barbecue defumado.</p>
+          <div class="menu-card-footer">
+            <span class="price">R$ 29,90</span>
+            <button class="btn btn-primary" onclick="openCustomize('Cheddar Explosion', 29.90, 'https://images.unsplash.com/photo-1586816001966-79b736744398?w=600&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=600&q=85" alt="Bacon Supreme" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <h3>Bacon Supreme</h3>
+          <p>Blend 200g, bacon duplo, queijo emental, barbecue e molho ranch.</p>
+          <div class="menu-card-footer">
+            <span class="price">R$ 32,90</span>
+            <button class="btn btn-primary" onclick="openCustomize('Bacon Supreme', 32.90, 'https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=600&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="menu-card-img">
+          <img src="img/monster-burger.jpg" alt="Monster Burger" loading="lazy">
+          <span class="tag hot">Monstro</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Monster Burger</h3>
+          <p>Dois blends 200g, queijo mussarela, bacon, ovo, calabresa e molho especial.</p>
+          <div class="menu-card-footer">
+            <span class="price">R$ 44,90</span>
+            <button class="btn btn-primary" onclick="openCustomize('Monster Burger', 44.90, 'img/monster-burger.jpg')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-aos="fade-up" data-aos-delay="500">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1603064752734-4c48eff53d05?w=600&q=85" alt="Chicken Crispy" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <h3>Chicken Crispy</h3>
+          <p>Peito de frango empanado crocante, queijo cheddar, alface e molho honey mustard.</p>
+          <div class="menu-card-footer">
+            <span class="price">R$ 27,90</span>
+            <button class="btn btn-primary" onclick="openCustomize('Chicken Crispy', 27.90, 'https://images.unsplash.com/photo-1603064752734-4c48eff53d05?w=600&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-aos="fade-up" data-aos-delay="600">
+        <div class="menu-card-img">
+          <img src="img/smash-burger.webp" alt="Smash Duplo" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <h3>Smash Duplo</h3>
+          <p>Dois smashes 90g com borda crocante, queijo americano, picles e molho especial.</p>
+          <div class="menu-card-footer">
+            <span class="price">R$ 28,90</span>
+            <button class="btn btn-primary" onclick="openCustomize('Smash Duplo', 28.90, 'img/smash-burger.webp')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-aos="fade-up" data-aos-delay="700">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600&q=85" alt="Veggie Prime" loading="lazy">
+          <span class="tag">Veggie</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Veggie Prime</h3>
+          <p>Hambúrguer de grão-de-bico e quinoa, rúcula, tomate seco, queijo vegano e molho pesto.</p>
+          <div class="menu-card-footer">
+            <span class="price">R$ 29,90</span>
+            <button class="btn btn-primary" onclick="openCustomize('Veggie Prime', 29.90, 'https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="combos section-gray section-padding" id="combos">
+  <div class="container">
+    <h2 class="section-title" data-aos="fade-up">Combos Completos</h2>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="80">O combo perfeito para matar sua fome</p>
+    <div class="combo-grid">
+      <div class="combo-card" data-aos="fade-up" data-aos-delay="0">
+        <span class="badge-combo">Mais Vendido</span>
+        <div class="combo-card-img">
+          <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=600&q=85" alt="Combo Brasa Prime" loading="lazy">
+        </div>
+        <div class="combo-card-body">
+          <h3>Combo Brasa Prime</h3>
+          <ul class="combo-items">
+            <li><i class="fas fa-check"></i> Brasa Prime Burger</li>
+            <li><i class="fas fa-check"></i> Batata frita cheddar &amp; bacon</li>
+            <li><i class="fas fa-check"></i> Refrigerante 350ml</li>
+          </ul>
+          <div class="combo-price">
+            <span class="current">R$ 49,90</span>
+            <span class="old">R$ 64,70</span>
+          </div>
+          <button class="btn btn-primary" onclick="addSimpleToCart('Combo Brasa Prime', 49.90, 'https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=600&q=85')">Adicionar</button>
+        </div>
+      </div>
+      <div class="combo-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="combo-card-img">
+          <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&q=85" alt="Combo Duplo Smash" loading="lazy">
+        </div>
+        <div class="combo-card-body">
+          <h3>Combo Duplo Smash</h3>
+          <ul class="combo-items">
+            <li><i class="fas fa-check"></i> 2 Smash Duplo</li>
+            <li><i class="fas fa-check"></i> Batata frita grande</li>
+            <li><i class="fas fa-check"></i> 2 Refrigerantes 350ml</li>
+          </ul>
+          <div class="combo-price">
+            <span class="current">R$ 59,90</span>
+            <span class="old">R$ 78,70</span>
+          </div>
+          <button class="btn btn-primary" onclick="addSimpleToCart('Combo Duplo Smash', 59.90, 'https://images.unsplash.com/photo-1561758033-48d5260ae1f5?w=600&q=85')">Adicionar</button>
+        </div>
+      </div>
+      <div class="combo-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="combo-card-img">
+          <img src="https://images.unsplash.com/photo-1586816001966-79b736744398?w=600&q=85" alt="Combo Família" loading="lazy">
+        </div>
+        <div class="combo-card-body">
+          <h3>Combo Família</h3>
+          <ul class="combo-items">
+            <li><i class="fas fa-check"></i> 4 hambúrgueres à escolha</li>
+            <li><i class="fas fa-check"></i> Batata frita grande</li>
+            <li><i class="fas fa-check"></i> 4 Refrigerantes 350ml</li>
+          </ul>
+          <div class="combo-price">
+            <span class="current">R$ 99,90</span>
+            <span class="old">R$ 139,60</span>
+          </div>
+          <button class="btn btn-primary" onclick="addSimpleToCart('Combo Família', 99.90, 'https://images.unsplash.com/photo-1550547660-d9450f859349?w=600&q=85')">Adicionar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bebidas section-dark section-padding" id="bebidas">
+  <div class="container">
+    <h2 class="section-title" data-aos="fade-up">Bebidas</h2>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="80">Refresque-se com nossas bebidas</p>
+    <div class="sub-grid">
+      <div class="sub-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="sub-card-img">
+          <img src="https://images.unsplash.com/photo-1581006852262-e4307cf6283a?w=400&q=85" alt="Coca-Cola" loading="lazy">
+        </div>
+        <div class="sub-card-body">
+          <h3>Coca-Cola</h3>
+          <p>Lata 350ml gelada</p>
+          <div class="sub-card-footer">
+            <span class="price">R$ 6,00</span>
+            <button class="btn btn-primary" onclick="addSimpleToCart('Coca-Cola', 6, 'https://images.unsplash.com/photo-1581006852262-e4307cf6283a?w=400&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="sub-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="sub-card-img">
+          <img src="https://images.unsplash.com/photo-1543253687-c931c8e01820?w=400&q=85" alt="Guaraná" loading="lazy">
+        </div>
+        <div class="sub-card-body">
+          <h3>Guaraná</h3>
+          <p>Lata 350ml gelada</p>
+          <div class="sub-card-footer">
+            <span class="price">R$ 6,00</span>
+            <button class="btn btn-primary" onclick="addSimpleToCart('Guaraná', 6, 'https://images.unsplash.com/photo-1543253687-c931c8e01820?w=400&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="sub-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="sub-card-img">
+          <img src="https://images.unsplash.com/photo-1544252890-c3e95e867389?w=400&q=85" alt="Suco Natural" loading="lazy">
+        </div>
+        <div class="sub-card-body">
+          <h3>Suco Natural</h3>
+          <p>Laranja ou limão 400ml</p>
+          <div class="sub-card-footer">
+            <span class="price">R$ 8,00</span>
+            <button class="btn btn-primary" onclick="addSimpleToCart('Suco Natural', 8, 'https://images.unsplash.com/photo-1544252890-c3e95e867389?w=400&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="sub-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="sub-card-img">
+          <img src="https://images.unsplash.com/photo-1559678192-150c6c2e7e7b?w=400&q=85" alt="Água Mineral" loading="lazy">
+        </div>
+        <div class="sub-card-body">
+          <h3>Água Mineral</h3>
+          <p>Garrafa 500ml</p>
+          <div class="sub-card-footer">
+            <span class="price">R$ 4,00</span>
+            <button class="btn btn-primary" onclick="addSimpleToCart('Água Mineral', 4, 'https://images.unsplash.com/photo-1559678192-150c6c2e7e7b?w=400&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sobremesas section-gray section-padding" id="sobremesas">
+  <div class="container">
+    <h2 class="section-title" data-aos="fade-up">Sobremesas</h2>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="80">Doce final para sua refeição</p>
+    <div class="sub-grid">
+      <div class="sub-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="sub-card-img">
+          <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&q=85" alt="Brownie" loading="lazy">
+        </div>
+        <div class="sub-card-body">
+          <h3>Brownie</h3>
+          <p>Brownie de chocolate com sorvete</p>
+          <div class="sub-card-footer">
+            <span class="price">R$ 12,00</span>
+            <button class="btn btn-primary" onclick="addSimpleToCart('Brownie', 12, 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="sub-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="sub-card-img">
+          <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=400&q=85" alt="Petit Gâteau" loading="lazy">
+        </div>
+        <div class="sub-card-body">
+          <h3>Petit Gâteau</h3>
+          <p>Bolinho de chocolate com calda</p>
+          <div class="sub-card-footer">
+            <span class="price">R$ 18,00</span>
+            <button class="btn btn-primary" onclick="addSimpleToCart('Petit Gâteau', 18, 'https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=400&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="sub-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="sub-card-img">
+          <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&q=85" alt="Milk-Shake" loading="lazy">
+        </div>
+        <div class="sub-card-body">
+          <h3>Milk-Shake</h3>
+          <p>Chocolate, morango ou baunilha</p>
+          <div class="sub-card-footer">
+            <span class="price">R$ 14,00</span>
+            <button class="btn btn-primary" onclick="addSimpleToCart('Milk-Shake', 14, 'https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="sub-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="sub-card-img">
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&q=85" alt="Sorvete" loading="lazy">
+        </div>
+        <div class="sub-card-body">
+          <h3>Sorvete</h3>
+          <p>2 bolas com calda a sua escolha</p>
+          <div class="sub-card-footer">
+            <span class="price">R$ 10,00</span>
+            <button class="btn btn-primary" onclick="addSimpleToCart('Sorvete', 10, 'https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&q=85')">Adicionar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo" aria-label="Brasa Prime Burger">
+          <span class="logo-icon">
+            <i class="fas fa-burger"></i>
+            <span class="flame"><i class="fas fa-fire"></i></span>
+          </span>
+          Brasa Prime
+        </a>
+        <p>O verdadeiro sabor da brasa. Hambúrgueres artesanais premium preparados com ingredientes selecionados e muito amor.</p>
+        <div class="social">
+          <a href="https://wa.me/5554997113266?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido." aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://instagram.com/brasaprimeburger" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+          <a href="https://facebook.com/brasaprimeburger" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://tiktok.com/@brasaprimeburger" aria-label="TikTok" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <a href="index.html">Início</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="index.html#combos">Combos</a>
+        <a href="index.html#about">Sobre</a>
+        <a href="index.html#testimonials">Avaliações</a>
+        <a href="index.html#footer">Contato</a>
+      </div>
+      <div>
+        <h4>Horário</h4>
+        <p>Ter a Dom: 18h às 23h</p>
+        <p>Sáb e Dom: 11h30 às 14h</p>
+        <p style="margin-top:18px;"><strong style="color:#D4A017;">Delivery:</strong> 30-45 min</p>
+        <p>Raio de 8km</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-phone"></i> (11) 99999-8888</li>
+          <li><i class="fab fa-whatsapp"></i> (11) 98888-7777</li>
+          <li><i class="fas fa-envelope"></i> contato@brasaprimeburger.com.br</li>
+          <li><i class="fas fa-map-marker-alt"></i> Rua Augusta, 1500 - Consolação, São Paulo - SP</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Brasa Prime Burger. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h3><i class="fas fa-shopping-bag"></i> Seu Carrinho</h3>
+    <button class="cart-close" onclick="toggleCart()">&times;</button>
+  </div>
+  <div class="cart-body" id="cartBody">
+    <div class="cart-empty" id="cartEmpty">
+      <i class="fas fa-shopping-bag"></i>
+      <p>Carrinho vazio</p>
+      <span>Adicione itens do cardápio</span>
+    </div>
+    <div id="cartItems"></div>
+  </div>
+  <div class="cart-footer" id="cartFooter" style="display:none;">
+    <div class="cart-total">
+      <span>Total</span>
+      <span class="cart-total-value" id="cartTotal">R$ 0,00</span>
+    </div>
+    <button class="btn btn-primary" onclick="finalizeOrder()"><i class="fab fa-whatsapp"></i> Finalizar Pedido</button>
+  </div>
+</div>
+
+<div class="order-overlay" id="orderOverlay" onclick="closeOrderForm()">
+  <div class="order-content" onclick="event.stopPropagation()">
+    <div class="order-header">
+      <h3><i class="fas fa-clipboard-list"></i> Finalizar Pedido</h3>
+      <button class="customize-close" onclick="closeOrderForm()">&times;</button>
+    </div>
+    <div class="order-body">
+      <div class="order-field">
+        <label>Nome Completo</label>
+        <input type="text" id="orderName" placeholder="Seu nome" required>
+      </div>
+      <div class="order-field">
+        <label>Telefone</label>
+        <input type="tel" id="orderPhone" placeholder="(11) 99999-8888" required>
+      </div>
+      <div class="order-field">
+        <label>Endereço de Entrega</label>
+        <input type="text" id="orderAddress" placeholder="Rua, número, bairro, complemento" required>
+      </div>
+      <div class="order-field">
+        <label>Forma de Pagamento</label>
+        <select id="orderPayment" required>
+          <option value="">Selecione...</option>
+          <option value="Dinheiro">Dinheiro</option>
+          <option value="Cartão de Crédito">Cartão de Crédito</option>
+          <option value="Cartão de Débito">Cartão de Débito</option>
+          <option value="Pix">Pix</option>
+        </select>
+      </div>
+    </div>
+    <div class="order-footer">
+      <button class="btn btn-outline" onclick="closeOrderForm()">Cancelar</button>
+      <button class="btn btn-primary" id="orderConfirmBtn">Confirmar Pedido</button>
+    </div>
+  </div>
+</div>
+
+<div class="customize-overlay" id="customizeOverlay" onclick="closeCustomize(event)">
+  <div class="customize-content" onclick="event.stopPropagation()">
+    <div class="customize-header">
+      <h3 id="customizeName">Burger <small id="customizePrice"></small></h3>
+      <button class="customize-close" onclick="closeCustomize()">&times;</button>
+    </div>
+    <div class="customize-body">
+      <div class="customize-section">
+        <h4><i class="fas fa-times-circle"></i> Remover Ingredientes</h4>
+        <div class="customize-checkboxes" id="customizeRemovals"></div>
+      </div>
+      <div class="customize-section">
+        <h4><i class="fas fa-plus-circle"></i> Adicionar Extras</h4>
+        <div class="customize-checkboxes" id="customizeExtras"></div>
+      </div>
+      <div class="customize-section">
+        <h4><i class="fas fa-pen"></i> Observações</h4>
+        <textarea class="customize-notes" id="customizeNotes" placeholder="Ex: Sem cebola, bem passado..." rows="3"></textarea>
+      </div>
+    </div>
+    <div class="customize-footer">
+      <button class="btn btn-outline" onclick="closeCustomize()">Cancelar</button>
+      <button class="btn btn-primary" id="customizeConfirmBtn">Adicionar ao Carrinho</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="itemModal">
+  <div class="modal-content" id="modalContent">
+    <button class="modal-close" id="modalClose">&times;</button>
+    <div class="modal-img-wrap">
+      <img class="modal-img" id="modalImg" src="" alt="">
+      <div class="modal-img-overlay"></div>
+      <span class="modal-img-badge"><i class="fas fa-fire"></i> Destaque</span>
+    </div>
+    <div class="modal-body">
+      <div class="modal-body-header">
+        <h2 id="modalName"></h2>
+        <div class="modal-price" id="modalPrice"></div>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <a href="#" class="btn btn-primary" id="modalBtn" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Pedir Agora</a>
+    </div>
+  </div>
+</div>
+
+<a href="https://wa.me/5554997113266?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido." class="whatsapp-float" aria-label="Fale conosco pelo WhatsApp" target="_blank" rel="noopener">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+<script defer>
+document.addEventListener('DOMContentLoaded', function() {
+  AOS.init({
+    duration: 800,
+    once: true,
+    offset: 80,
+    easing: 'ease-out-cubic'
+  });
+
+  const hamburger = document.getElementById('hamburger');
+  const navMenu = document.getElementById('navMenu');
+  document.getElementById('cartToggle').addEventListener('click', function(e) {
+    e.stopPropagation();
+    toggleCart();
+  });
+  hamburger.addEventListener('click', function() {
+    const isOpen = navMenu.classList.toggle('open');
+    hamburger.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+  navMenu.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      navMenu.classList.remove('open');
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    });
+  });
+
+  const itemModal = document.getElementById('itemModal');
+  const modalImg = document.getElementById('modalImg');
+  const modalName = document.getElementById('modalName');
+  const modalDesc = document.getElementById('modalDesc');
+  const modalPrice = document.getElementById('modalPrice');
+  const modalBtn = document.getElementById('modalBtn');
+  const modalClose = document.getElementById('modalClose');
+
+  function openModal(img, name, desc, price, whatsappUrl) {
+    modalImg.src = img;
+    modalImg.alt = name;
+    modalName.textContent = name;
+    modalDesc.textContent = desc;
+    modalPrice.textContent = price;
+    modalBtn.href = whatsappUrl;
+    itemModal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    itemModal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('.menu-card, .combo-card').forEach(function(card) {
+    card.addEventListener('click', function(e) {
+      if (e.target.closest('.btn-primary') || e.target.closest('.btn')) return;
+      const img = card.querySelector('img').src;
+      const name = card.querySelector('h3').textContent;
+      const desc = card.querySelector('p') ? card.querySelector('p').textContent : '';
+      const priceEl = card.querySelector('.price, .current');
+      const price = priceEl ? priceEl.textContent : '';
+      const btn = card.querySelector('.btn-primary');
+      const whatsappUrl = btn ? btn.href : '#';
+      openModal(img, name, desc, price, whatsappUrl);
+    });
+  });
+
+  modalClose.addEventListener('click', closeModal);
+  itemModal.addEventListener('click', function(e) {
+    if (e.target === itemModal) closeModal();
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeModal();
+  });
+});
+
+const CART_KEY = 'bp_cart';
+let cart = loadCart();
+
+const defaultExtras = [
+  { name: 'Bacon Extra', price: 4 },
+  { name: 'Cheddar Extra', price: 3 },
+  { name: 'Ovo', price: 3 },
+  { name: 'Calabresa', price: 3.50 },
+  { name: 'Batata Frita', price: 8 },
+  { name: 'Molho Especial', price: 2 }
+];
+
+const defaultIngredients = [
+  'Alface', 'Tomate', 'Cebola', 'Picles', 'Mostarda', 'Ketchup', 'Maionese', 'Barbecue'
+];
+
+function loadCart() {
+  try {
+    const raw = localStorage.getItem(CART_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) return parsed;
+    }
+  } catch (e) {}
+  return [];
+}
+
+function saveCart() {
+  localStorage.setItem(CART_KEY, JSON.stringify(cart));
+  renderCart();
+  updateCartCount();
+}
+
+function updateCartCount() {
+  const count = cart.reduce(function(s, i) { return s + i.qty; }, 0);
+  const badge = document.getElementById('cartCount');
+  if (badge) {
+    badge.textContent = count;
+    badge.classList.toggle('show', count > 0);
+  }
+}
+
+function toggleCart() {
+  const sidebar = document.getElementById('cartSidebar');
+  const overlay = document.getElementById('cartOverlay');
+  const isOpen = sidebar.classList.toggle('open');
+  overlay.classList.toggle('open');
+  document.body.style.overflow = isOpen ? 'hidden' : '';
+  if (isOpen) renderCart();
+}
+
+function renderCart() {
+  const container = document.getElementById('cartItems');
+  const empty = document.getElementById('cartEmpty');
+  const footer = document.getElementById('cartFooter');
+  let total = 0;
+
+  if (!cart.length) {
+    container.innerHTML = '';
+    if (empty) empty.style.display = 'flex';
+    if (footer) footer.style.display = 'none';
+    return;
+  }
+
+  if (empty) empty.style.display = 'none';
+  let html = '';
+  cart.forEach(function(item, idx) {
+    const itemTotal = item.price * item.qty;
+    total += itemTotal;
+    let details = '';
+    if (item.removals && item.removals.length) details += '<small style="color:#e74c3c;display:block;margin:2px 0;">Sem: ' + item.removals.join(', ') + '</small>';
+    if (item.extras && item.extras.length) details += '<small style="color:#27ae60;display:block;margin:2px 0;">+ ' + item.extras.join(', ') + '</small>';
+    if (item.notes) details += '<small style="color:#D4A017;display:block;margin:2px 0;">Obs: ' + item.notes + '</small>';
+    html += '<div class="cart-item">';
+    html += '<div class="cart-item-img"><img src="' + item.img + '" alt="' + item.name + '"></div>';
+    html += '<div class="cart-item-info"><div class="cart-item-name">' + item.name + '</div>';
+    html += details;
+    html += '<div class="cart-item-controls"><div class="cart-item-qty"><button onclick="decQty(' + idx + ')">-</button><span>' + item.qty + '</span><button onclick="incQty(' + idx + ')">+</button></div>';
+    html += '<span class="cart-item-price">R$ ' + itemTotal.toFixed(2).replace('.', ',') + '</span></div></div>';
+    html += '<button class="cart-item-remove" onclick="removeItem(' + idx + ')">&times;</button>';
+    html += '</div>';
+  });
+  container.innerHTML = html;
+  document.getElementById('cartTotal').textContent = 'R$ ' + total.toFixed(2).replace('.', ',');
+  if (footer) footer.style.display = 'block';
+}
+
+function incQty(idx) {
+  cart[idx].qty += 1;
+  saveCart();
+}
+
+function decQty(idx) {
+  if (cart[idx].qty > 1) {
+    cart[idx].qty -= 1;
+  } else {
+    cart.splice(idx, 1);
+  }
+  saveCart();
+}
+
+function removeItem(idx) {
+  cart.splice(idx, 1);
+  saveCart();
+}
+
+function openCustomize(name, price, img) {
+  const overlay = document.getElementById('customizeOverlay');
+  document.getElementById('customizeName').innerHTML = name + ' <small id="customizePrice">R$ ' + price.toFixed(2).replace('.', ',') + '</small>';
+  document.getElementById('customizePrice').textContent = 'R$ ' + price.toFixed(2).replace('.', ',');
+  document.getElementById('customizeNotes').value = '';
+
+  const removalsContainer = document.getElementById('customizeRemovals');
+  removalsContainer.innerHTML = '';
+  defaultIngredients.forEach(function(ing) {
+    var label = document.createElement('label');
+    label.className = 'customize-checkbox';
+    label.innerHTML = '<input type="checkbox" value="' + ing + '"> <span>' + ing + '</span>';
+    removalsContainer.appendChild(label);
+  });
+
+  const extrasContainer = document.getElementById('customizeExtras');
+  extrasContainer.innerHTML = '';
+  defaultExtras.forEach(function(ext) {
+    var label = document.createElement('label');
+    label.className = 'customize-checkbox';
+    label.innerHTML = '<input type="checkbox" value="' + ext.name + '" data-price="' + ext.price + '"> <span>' + ext.name + ' <small>R$ ' + ext.price.toFixed(2).replace('.', ',') + '</small></span>';
+    extrasContainer.appendChild(label);
+  });
+
+  document.getElementById('customizeConfirmBtn').onclick = function() {
+    addToCart(name, price, img);
+  };
+
+  overlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  window._customizeBurger = { name: name, price: price, img: img };
+}
+
+function closeCustomize(e) {
+  if (e && e.target !== e.currentTarget) return;
+  document.getElementById('customizeOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function addToCart(name, price, img) {
+  const removals = [];
+  document.querySelectorAll('#customizeRemovals input:checked').forEach(function(cb) {
+    removals.push(cb.value);
+  });
+  const extras = [];
+  let extraTotal = 0;
+  document.querySelectorAll('#customizeExtras input:checked').forEach(function(cb) {
+    extras.push(cb.value);
+    extraTotal += parseFloat(cb.dataset.price);
+  });
+  const notes = document.getElementById('customizeNotes').value.trim();
+
+  const finalPrice = price + extraTotal;
+  const existing = cart.findIndex(function(item) {
+    return item.name === name && JSON.stringify(item.removals) === JSON.stringify(removals) && JSON.stringify(item.extras) === JSON.stringify(extras) && item.notes === notes;
+  });
+
+  if (existing > -1) {
+    cart[existing].qty += 1;
+  } else {
+    cart.push({
+      name: name,
+      price: finalPrice,
+      img: img,
+      qty: 1,
+      removals: removals,
+      extras: extras,
+      notes: notes
+    });
+  }
+
+  saveCart();
+  closeCustomize();
+  toggleCart();
+}
+
+function addSimpleToCart(name, price, img) {
+  const existing = cart.findIndex(function(item) {
+    return item.name === name && (!item.removals || !item.removals.length) && (!item.extras || !item.extras.length) && !item.notes;
+  });
+  if (existing > -1) {
+    cart[existing].qty += 1;
+  } else {
+    cart.push({ name: name, price: price, img: img, qty: 1, removals: [], extras: [], notes: '' });
+  }
+  saveCart();
+  toggleCart();
+}
+
+function finalizeOrder() {
+  if (!cart.length) return;
+  document.getElementById('orderName').value = '';
+  document.getElementById('orderPhone').value = '';
+  document.getElementById('orderAddress').value = '';
+  document.getElementById('orderPayment').value = '';
+  document.getElementById('orderOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeOrderForm() {
+  document.getElementById('orderOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('orderConfirmBtn').addEventListener('click', function() {
+  const name = document.getElementById('orderName').value.trim();
+  const phone = document.getElementById('orderPhone').value.trim();
+  const address = document.getElementById('orderAddress').value.trim();
+  const payment = document.getElementById('orderPayment').value;
+  if (!name || !phone || !address || !payment) {
+    alert('Preencha todos os campos para continuar.');
+    return;
+  }
+  closeOrderForm();
+  let msg = 'Olá! Gostaria de fazer um pedido:%0A%0A';
+  msg += '*--- PEDIDO ---*%0A';
+  let total = 0;
+  cart.forEach(function(item) {
+    const itemTotal = item.price * item.qty;
+    total += itemTotal;
+    msg += '%0A' + item.qty + 'x ' + item.name + ' - R$ ' + itemTotal.toFixed(2).replace('.', ',');
+    if (item.removals && item.removals.length) msg += '%0A   *Sem:* ' + item.removals.join(', ');
+    if (item.extras && item.extras.length) msg += '%0A   *Extras:* ' + item.extras.join(', ');
+    if (item.notes) msg += '%0A   *Obs:* ' + item.notes;
+  });
+  msg += '%0A%0A*Total: R$ ' + total.toFixed(2).replace('.', ',') + '*';
+  msg += '%0A%0A*--- DADOS DO CLIENTE ---*';
+  msg += '%0A*Nome:* ' + name;
+  msg += '%0A*Telefone:* ' + phone;
+  msg += '%0A*Endereço:* ' + address;
+  msg += '%0A*Pagamento:* ' + payment;
+  window.open('https://wa.me/5554997113266?text=' + msg, '_blank');
+});
+
+updateCartCount();
+</script>
+</body>
+</html>
